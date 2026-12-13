@@ -1,5 +1,7 @@
 # Kalyan Portfolio
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fkalyan-portfolio-181717?style=flat-square&logo=github)](https://github.com/kalyan870/kalyan-portfolio) [![Primary language](https://img.shields.io/badge/Primary%20language-HTML-2563eb?style=flat-square)](https://github.com/kalyan870/kalyan-portfolio) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://kalyan-portfolio95.netlify.app/)
+
 <p align="center"><strong>A personal portfolio for presenting Kalyan's student profile, selected work, skills, and resume.</strong></p>
 **Live link:** [https://kalyan-portfolio95.netlify.app/](https://kalyan-portfolio95.netlify.app/)
 
