@@ -7,6 +7,12 @@
 
 <p align="center">Static web · HTML · CSS · JavaScript</p>
 
+## Live preview
+
+![Live screenshot of Kalyan Portfolio](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://kalyan-portfolio95.netlify.app/)
+
 ## Project overview
 
 The repository contains a single-page portfolio, a profile image, and a downloadable PDF resume. The page introduces Kalyan as a third-year B.Tech CSE student and links to project and professional profiles.
