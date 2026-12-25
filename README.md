@@ -7,6 +7,16 @@
 
 <p align="center">Static web · HTML · CSS · JavaScript</p>
 
+## Preview locally
+
+This repository is a dependency-free static HTML concept. From the repository root, start Python's built-in web server:
+
+```bash
+python -m http.server 8000
+```
+
+Open <http://localhost:8000/>. The screenshots and architecture notes show the concept scope; planned flows are not connected backend features.
+
 ## Live preview
 
 ![Live screenshot of Kalyan Portfolio](docs/screenshots/live-preview.png)
